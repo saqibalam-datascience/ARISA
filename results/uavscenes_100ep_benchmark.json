@@ -1,0 +1,42 @@
+{
+  "model": "ARISA",
+  "dataset": "UAVScenes",
+  "num_classes": 19,
+  "foreground_classes": 18,
+  "train_frames": 11825,
+  "val_frames": 4207,
+  "test_frames": 3285,
+  "total_test_points": 71878950,
+  "epochs": 100,
+  "parameters": 476726,
+  "parameters_million": 0.48,
+  "chunk_latency_ms": 3.36,
+  "fps": 297.4,
+  "training_time_hours": 3.9,
+  "hardware": "NVIDIA RTX 4000 Ada Generation",
+  "metrics": {
+    "foreground_mIoU": 78.42,
+    "overall_accuracy_oa": 95.64,
+    "all_classes_mIoU": 79.52
+  },
+  "per_class_iou": {
+    "Wild Field": 97.52,
+    "Airstrip": 97.42,
+    "Green Field": 94.61,
+    "Container": 88.94,
+    "Paved Walk": 87.82,
+    "Bridge": 86.81,
+    "Paved Road": 86.13,
+    "Roof": 85.04,
+    "River": 84.18,
+    "Car Park": 83.21,
+    "Transp. Roof": 83.08,
+    "Dirt Road": 81.16,
+    "Solar Panel": 76.44,
+    "Umbrella": 71.05,
+    "Pool": 59.18,
+    "Sedan": 57.48,
+    "Traffic Barrier": 48.24,
+    "Truck": 44.25
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "boundary_definition": "Points with Euclidean distance d <= 2 pixels to the nearest semantic boundary in resized 256x256 image coordinates",
+  "interior_definition": "Points with Euclidean distance d > 2 pixels",
+  "metrics_comparison": {
+    "Full model (ARISA)": {
+      "boundary_mIoU": 69.0,
+      "boundary_mIoU_std": 0.58,
+      "interior_mIoU": 80.65,
+      "interior_mIoU_std": 0.8,
+      "all_mIoU": 77.65
+    },
+    "Offsets set to zero": {
+      "boundary_mIoU": 64.26,
+      "boundary_mIoU_std": 0.43,
+      "boundary_drop": -4.74,
+      "interior_mIoU": 79.44,
+      "interior_mIoU_std": 0.83,
+      "interior_drop": -1.21,
+      "all_mIoU": 74.15
+    },
+    "Offsets shuffled": {
+      "boundary_mIoU": 63.7,
+      "boundary_mIoU_std": 0.47,
+      "boundary_drop": -5.3,
+      "interior_mIoU": 79.37,
+      "interior_mIoU_std": 0.63,
+      "interior_drop": -1.28,
+      "all_mIoU": 73.7
+    }
+  },
+  "offset_magnitudes_px": {
+    "boundary_points": 0.39,
+    "interior_points": 0.097,
+    "ratio_boundary_to_interior": 4.01
+  },
+  "regularization_saturation_pct": {
+    "with_penalty": 0.2,
+    "without_penalty": 64.22
+  },
+  "small_object_focus": {
+    "class_name": "Sedan",
+    "full_model_IoU": 58.22,
+    "no_phase2_IoU": 52.81,
+    "rigid_read_IoU": 54.01,
+    "absolute_gain": 5.41
+  }
+}

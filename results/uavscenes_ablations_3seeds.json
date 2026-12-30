@@ -1,0 +1,65 @@
+{
+  "protocol": "50 Epochs, 3 Random Seeds (42, 43, 44), Peak Val mIoU Checkpoint Selection",
+  "variants": {
+    "Full model (ARISA)": {
+      "parameters": 476726,
+      "mean_offset_px": 0.153,
+      "std_offset_px": 0.004,
+      "mIoU_mean": 77.65,
+      "mIoU_std": 0.83,
+      "OA_mean": 95.27,
+      "OA_std": 0.03
+    },
+    "No Phase 2": {
+      "parameters": 418355,
+      "mean_offset_px": null,
+      "mIoU_mean": 77.16,
+      "mIoU_std": 0.47,
+      "OA_mean": 95.08,
+      "OA_std": 0.07
+    },
+    "Rigid read": {
+      "parameters": 468276,
+      "mean_offset_px": null,
+      "mIoU_mean": 77.28,
+      "mIoU_std": 1.11,
+      "OA_mean": 95.19,
+      "OA_std": 0.06
+    },
+    "CE only": {
+      "parameters": 476726,
+      "mean_offset_px": 3.043,
+      "std_offset_px": 0.128,
+      "mIoU_mean": 75.35,
+      "mIoU_std": 1.21,
+      "OA_mean": 95.42,
+      "OA_std": 0.05
+    },
+    "No offset penalty": {
+      "parameters": 476726,
+      "mean_offset_px": 3.164,
+      "std_offset_px": 0.05,
+      "mIoU_mean": 77.55,
+      "mIoU_std": 0.61,
+      "OA_mean": 95.26,
+      "OA_std": 0.05
+    },
+    "Offsets zeroed (test-time)": {
+      "parameters": 476726,
+      "mean_offset_px": 0.0,
+      "mIoU_mean": 74.15,
+      "mIoU_std": 0.64,
+      "OA_mean": 94.99,
+      "OA_std": 0.05
+    },
+    "Offsets shuffled (test-time)": {
+      "parameters": 476726,
+      "mean_offset_px": 0.153,
+      "std_offset_px": 0.004,
+      "mIoU_mean": 73.7,
+      "mIoU_std": 0.65,
+      "OA_mean": 94.9,
+      "OA_std": 0.05
+    }
+  }
+}
