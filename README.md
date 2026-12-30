@@ -1,6 +1,6 @@
 # ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality
 
-Official PyTorch implementation of **ARISA**, accepted for publication in **IEEE Geoscience and Remote Sensing Letters (GRSL)**.
+Official PyTorch implementation of **ARISA**.
 
 **Authors:** Saqib Alam Ansari, Jaya Sreevalsan-Nair (Senior Member, IEEE), and Atef Abdrabou (Member, IEEE)
 
