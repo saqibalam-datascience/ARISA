@@ -161,17 +161,7 @@ print(f"Logits shape: {logits.shape}, Offset du shape: {du.shape}, dv shape: {dv
 
 ## Citation
 
-If you find ARISA useful for your research, please consider citing our letter:
-
-```bibtex
-@article{arisa2026grsl,
-  author    = {Ansari, Saqib Alam and Sreevalsan-Nair, Jaya and Abdrabou, Atef},
-  title     = {ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality},
-  journal   = {IEEE Geoscience and Remote Sensing Letters},
-  year      = {2026},
-  note      = {Accepted}
-}
-```
+Citation will be added upon publication.
 
 ---
 
